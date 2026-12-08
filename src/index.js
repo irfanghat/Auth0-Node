@@ -7,7 +7,7 @@ const app = express();
 
 app.use(
   auth({
-    authRequired: false, // set to true to require authentication for all routes
+    authRequired: false,
     auth0Logout: true,
     secret: process.env.SECRET,
     baseURL: process.env.BASE_URL,
